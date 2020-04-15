@@ -10,7 +10,7 @@ Hiragana is the simplest writing system in Japanese.
 - It represents all the sounds in Japanese.
 - It is the default writing system for words or parts of words that do not use kanji.
 
-The unit of pronunciation in English is the syllable. In Japanese, the unit of pronunciation is the *mora* (plural *morae* or *moras*).
+The unit of pronunciation in English is the syllable. For example, the word *fascination* has four syllables: *fas-ci-na-tion*. In Japanese, the unit of pronunciation is the *mora* (plural *morae* or *moras*).
 
 Hiragana is typically organized into a table called the <ruby>五<rt>ご</rt>十<rt>じゅう</rt>音<rt>おん</rt>表<rt>ひょう</rt></ruby> (gojuu-on-hyou, fifty sounds table). It looks like this:
 
