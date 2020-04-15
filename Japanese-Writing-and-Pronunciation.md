@@ -18,11 +18,21 @@ Hiragana is typically organized into a table called the <ruby>五<rt>ご</rt>十
 |     | ゑ*  | れ  |      | め  | へ  | ね  | て  | せ   | け  | え  | e   |
 |     | を  | ろ  | よ   | も  | ほ  | の  | と  | そ   | こ  | お  | o   |
 
+To read this table, first pick a column (<ruby>行<rt>ぎょう</rt></ruby>, gyou), and then pick a row (<ruby>列<rt>れつ</rt></ruby>, retsu).
+
 ### Notes
 
 - ゐ, ゑ: not used in modern Japanese, may be seen in names
 - ふ: pronounced *fu*
 
 ## Katakana
+
+| n   | w   | r   | y   | m   | h   | n   | t   | s   | k   | \-  |     |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ン  | ワ  | ラ  | ヤ   | マ  | ハ  | ナ  | タ  | サ   | カ  | ア  | a   |
+|     | ヰ*  | リ  |      | ミ  | ヒ  | ニ  | チ*  | シ*   | キ  | イ  | i   |
+|     |     | ル  | ユ   | ム  | フ*  | ヌ  | ツ*  | ス   | ク  | ウ  | u   |
+|     | ヱ*  | レ  |      | メ  | ヘ  | ネ  | テ  | セ   | ケ  | エ  | e   |
+|     | ヲ  | ロ  | ヨ   | モ  | ホ  | ノ  | ト  | ソ   | コ  | オ  | o   |
 
 ## Kanji
