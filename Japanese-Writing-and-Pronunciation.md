@@ -1,6 +1,6 @@
 ## In Japanese, there are *three* main writing systems.
 
-They are *hiragana* (<ruby>平<rt>ひら</rt>仮<rt>か</rt>名<rt>な</rt></ruby>, ひらがな), *katakana* (<ruby>片<rt>かた</rt>仮<rt>か</rt>名<rt>な</rt></ruby>, カタカナ), and *kanji* (<ruby>漢<rt>かん</rt>字<rt>じ</rt></ruby>).
+They are *hiragana* (<ruby>平<rt>ひら</rt>仮<rt>が</rt>名<rt>な</rt></ruby>, ひらがな), *katakana* (<ruby>片<rt>かた</rt>仮<rt>か</rt>名<rt>な</rt></ruby>, カタカナ), and *kanji* (<ruby>漢<rt>かん</rt>字<rt>じ</rt></ruby>).
 
 Hiragana and katakana are collectively referred to as *kana* (<ruby>仮<rt>か</rt>名<rt>な</rt></ruby>).
 
