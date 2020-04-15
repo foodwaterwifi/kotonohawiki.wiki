@@ -1,3 +1,7 @@
+## Pronunciation
+
+The unit of pronunciation in English is the syllable. For example, the word *fascination* has four syllables: *fas-ci-na-tion*. In Japanese, however, the unit of pronunciation is the *mora* (plural *morae* or *moras*). It can be considered a syllable, but to be more precise, here I will use the term *mora* exclusively. A mora starts in a consonant and ends in a vowel. 
+
 ## In Japanese, there are *three* main writing systems.
 
 They are *hiragana* (<ruby>平<rt>ひら</rt>仮<rt>が</rt>名<rt>な</rt></ruby>, ひらがな), *katakana* (<ruby>片<rt>かた</rt>仮<rt>か</rt>名<rt>な</rt></ruby>, カタカナ), and *kanji* (<ruby>漢<rt>かん</rt>字<rt>じ</rt></ruby>).
@@ -9,8 +13,6 @@ Hiragana and katakana are collectively referred to as *kana* (<ruby>仮<rt>か</
 Hiragana is the simplest writing system in Japanese.
 - It represents all the sounds in Japanese.
 - It is the default writing system for words or parts of words that do not use kanji.
-
-The unit of pronunciation in English is the syllable. For example, the word *fascination* has four syllables: *fas-ci-na-tion*. In Japanese, however, the unit of pronunciation is the *mora* (plural *morae* or *moras*). It can be considered a syllable, but to be more precise, here I will use the term *mora* exclusively. A mora starts in a consonant and ends in a vowel. 
 
 Hiragana is typically organized into a table called the <ruby>五<rt>ご</rt>十<rt>じゅう</rt>音<rt>おん</rt>表<rt>ひょう</rt></ruby> (gojuu-on-hyou, fifty sounds table). It looks like this:
 
