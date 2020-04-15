@@ -4,7 +4,11 @@ They are *hiragana*, *katakana*, and *kanji*.
 
 ## Hiragana
 
-Hiragana is typically organized into a table like the one below. This is often referred to as the <ruby>五<rt>ご</rt>十<rt>じゅう</rt>音<rt>おん</rt>表<rt>ひょう</rt></ruby> (fifty sounds table).
+Hiragana is the simplest writing system in Japanese.
+- It represents all the sounds in Japanese.
+- It is the default writing system for words or parts of words that do not use kanji.
+
+Hiragana is typically organized into a table called the <ruby>五<rt>ご</rt>十<rt>じゅう</rt>音<rt>おん</rt>表<rt>ひょう</rt></ruby> (gojuu-on-hyou, fifty sounds table). It looks like this:
 
 | n   | w   | r   | y   | m   | h   | n   | t   | s   | k   | \-  |     |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
