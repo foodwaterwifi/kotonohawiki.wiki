@@ -22,7 +22,9 @@ Hiragana is typically organized into a table called the <ruby>五<rt>ご</rt>十
 |     | ゑ*  | れ  |      | め  | へ  | ね  | て  | せ   | け  | え  | e   |
 |     | を  | ろ  | よ   | も  | ほ  | の  | と  | そ   | こ  | お  | o   |
 
-To read this table, first pick a column (<ruby>行<rt>ぎょう</rt></ruby>, gyou), and then pick a row (<ruby>列<rt>れつ</rt></ruby>, retsu). For example, if you picked the k-column and the a-row, this gives you the 
+To read this table, first pick a column (<ruby>行<rt>ぎょう</rt></ruby>, gyou), and then pick a row (<ruby>列<rt>れつ</rt></ruby>, retsu). For example, if you picked the k-column and the a-row, this gives you the hiragana か (ka).
+
+I have put asterisks next to characters that require special attention. I will explain more about them in the pronunciation section.
 
 ### Notes
 
