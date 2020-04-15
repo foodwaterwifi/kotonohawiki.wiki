@@ -6,6 +6,7 @@ A mora starts in a *consonant* and ends in a *vowel*. There are *voiced* consona
 - The unvoiced consonants in Japanese are: k, s, t, n, h, m, y, r, w, n
 - The vowels in Japanese are: a, i, u, e, o
 
+## Writing Systems
 ## In Japanese, there are *three* main writing systems.
 
 They are *hiragana* (<ruby>平<rt>ひら</rt>仮<rt>が</rt>名<rt>な</rt></ruby>, ひらがな), *katakana* (<ruby>片<rt>かた</rt>仮<rt>か</rt>名<rt>な</rt></ruby>, カタカナ), and *kanji* (<ruby>漢<rt>かん</rt>字<rt>じ</rt></ruby>).
