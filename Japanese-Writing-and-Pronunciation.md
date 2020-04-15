@@ -1,6 +1,7 @@
 ## In Japanese, there are *three* main writing systems.
 
 They are *hiragana*, *katakana*, and *kanji*.
+Hiragana and katakana may collectively be referred to as *kana* (<ruby>仮<rt>か</rt>名<rt>な</rt></ruby>).
 
 ## Hiragana
 
@@ -18,7 +19,7 @@ Hiragana is typically organized into a table called the <ruby>五<rt>ご</rt>十
 |     | ゑ*  | れ  |      | め  | へ  | ね  | て  | せ   | け  | え  | e   |
 |     | を  | ろ  | よ   | も  | ほ  | の  | と  | そ   | こ  | お  | o   |
 
-To read this table, first pick a column (<ruby>行<rt>ぎょう</rt></ruby>, gyou), and then pick a row (<ruby>列<rt>れつ</rt></ruby>, retsu).
+To read this table, first pick a column (<ruby>行<rt>ぎょう</rt></ruby>, gyou), and then pick a row (<ruby>列<rt>れつ</rt></ruby>, retsu). For example, if you picked the k-column and the a-row, this gives you the 
 
 ### Notes
 
