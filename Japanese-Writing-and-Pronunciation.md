@@ -1,6 +1,7 @@
 ## In Japanese, there are *three* main writing systems.
 
 They are *hiragana*, *katakana*, and *kanji*.
+
 Hiragana and katakana may collectively be referred to as *kana* (<ruby>仮<rt>か</rt>名<rt>な</rt></ruby>).
 
 ## Hiragana
