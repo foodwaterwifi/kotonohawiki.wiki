@@ -3,7 +3,7 @@
 The unit of pronunciation in English is the syllable. For example, the word *fascination* has four syllables: *fas-ci-na-tion*. In Japanese, however, the unit of pronunciation is the *mora* (plural *morae* or *moras*).
 
 In Japanese, a mora can take four forms:
-- a consonant followed by a vowel: *ka*, *so*, *ma*, *kyo*, *sha*, *tsu*, *ya*
+- a consonant followed by a vowel: *ka*, *so*, *ma*, *sha*, *tsu*, *ya*
 - a consonant followed by a glide and a vowel: *kya*, *hyu*, *byo*
 - a vowel: *a*, *i*, *u*, *e*, *o*
 - the nasal sound: *n*
