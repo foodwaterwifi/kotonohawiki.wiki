@@ -3,15 +3,11 @@
 The unit of pronunciation in English is the syllable. For example, the word *fascination* has four syllables: *fas-ci-na-tion*. In Japanese, however, the unit of pronunciation is the *mora* (plural *morae* or *moras*).
 
 In Japanese, a mora can take four forms:
-- a consonant followed by a vowel: *ka*, *so*, *ma*, *sha*, *tsu*, *ya*
-- a consonant followed by a glide and a vowel: *kya*, *hyu*, *byo*
-- a vowel: *a*, *i*, *u*, *e*, *o*
-- the nasal sound: *n*
-- a germinate sound: the first *s* in *hassou*, the first *k* in *gakkou* (think English *cattail*)
-
-In Japanese, a mora starts in a *consonant* and ends in a *vowel*. There are *voiced* consonants (consonants for which you vibrate your vocal chords) and *unvoiced* consonants (consonants for which you do not vibrate your vocal chords).
-- The unvoiced consonants in Japanese are: k, s, t, n, h, m, y, r, w, n
-- The vowels in Japanese are: a, i, u, e, o
+- a consonant followed by a vowel: /ka/, /so/, /ma/, /sha/, /tsu/, /ya/
+- a consonant followed by a glide and a vowel: /kya/, /hyu/, /byo/
+- a vowel: /a/, /i/, /u/, /e/, /o/
+- the nasal sound: /n/
+- a geminate sound: the first /s/ in /hassou/, the first /k/ in /gakkou/ (think English *cattail*)
 
 ## Writing Systems
 ### In Japanese, there are *three* main writing systems.
