@@ -7,7 +7,7 @@ In Japanese, a mora can take four forms:
 - a consonant followed by a glide and a vowel: /kya/, /hyu/, /byo/
 - a vowel: /a/, /i/, /u/, /e/, /o/
 - the nasal sound: /n/
-- a geminate sound: the first /s/ in /hassou/, the first /k/ in /gakkou/ (think English *cattail*)
+- a geminate sound: the first /s/ in *hassou*, the first /k/ in *gakkou* (this is realized as a stop: think English *cattail*)
 
 ## Writing Systems
 ### In Japanese, there are *three* main writing systems.
