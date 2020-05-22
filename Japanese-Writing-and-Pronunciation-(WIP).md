@@ -6,8 +6,8 @@ In Japanese, a mora can take four forms:
 - a consonant followed by a vowel: /ka/, /so/, /ma/, /sha/, /tsu/, /ya/
 - a consonant followed by a glide and a vowel: /kya/, /hyu/, /byo/
 - a vowel: /a/, /i/, /u/, /e/, /o/
-- the nasal sound: /n/
-- a geminate sound: the first /s/ in *hassou*, the first /k/ in *gakkou*
+- the nasal sound (撥音): /n/
+- the geminate sound (促音): the first /s/ in *hassou*, the first /k/ in *gakkou*
 
 ## Writing Systems
 ### In Japanese, there are *three* main writing systems.
@@ -33,6 +33,8 @@ Hiragana is typically organized into a table called the <ruby>五<rt>ご</rt>十
 |     | を  | ろ  | よ   | も  | ほ  | の  | と  | そ   | こ  | お  | o   |
 
 To read this table, first pick a column (<ruby>行<rt>ぎょう</rt></ruby>, gyou), and then pick a row (<ruby>列<rt>れつ</rt></ruby>, retsu). For example, if you picked the k-column and the a-row, this gives you the hiragana か (ka).
+
+All of the words in the 
 
 I have put asterisks next to characters that require special attention. I will explain more about them in the pronunciation section.
 
